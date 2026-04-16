@@ -1,98 +1,97 @@
-#  Renewable Energy & Electrification Systems Portfolio
-
-## About This Portfolio
-This repository presents a structured engineering portfolio of MATLAB/Simulink and electrical design projects focused on renewable energy systems, power electronics, and electrification applications.
-
-The portfolio demonstrates a complete engineering workflow from system modeling to control design and system-level integration.
+# PV Solar Energy Systems Design Portfolio  
+## Residential • Commercial • Water Pumping Applications
 
 ---
 
-## Core Engineering Focus
+##  Overview
 
-- Power Electronics Applications in Renewable Energy Systems
-- Electrical Systems Design & Simulation
-- Solar PV Systems (On-grid & Off-grid)
-- Energy Storage & Battery Systems
-- Electric Vehicle Charging Systems
+This portfolio presents a collection of **solar photovoltaic (PV) system designs** for real-world applications, including residential buildings, commercial facilities, and water pumping systems.
+
+The work focuses on complete engineering design workflows from **load analysis to system sizing and CAD/BIM modeling**.
 
 ---
 
-## System Architecture Overview
+##  Objectives
 
-All projects are connected as part of a complete energy system:
-
--  Generation: PV Solar Systems
--  Conversion: DC-DC Converters & MPPT Control
--  Storage: Lithium-ion Battery Systems
--  Load: Electric Vehicle Charging Systems
--  Integration: Off-Grid / Microgrid Systems
+- Design efficient PV systems for different applications
+- Perform load assessment and energy demand analysis
+- Size PV panels, inverters, and batteries
+- Develop engineering drawings using CAD tools
+- Apply real-world renewable energy design standards
 
 ---
 
-##  Featured Projects
+##  Project Categories
 
-###  PV MPPT Boost Converter System (4kW)
-Simulation of a solar PV system with DC-DC boost converter and Perturb & Observe MPPT algorithm.
-
- Repository:
-- pv_mppt_boost_converter_4kw_simulink
-
----
-
-### 🌐Off-Grid PV System Design
-Complete design of an off-grid solar PV system including load analysis and system sizing.
-
- Repository:
-- sizing_and_design_of_solar_pv_off_grid_system
+###  Residential PV Systems
+- Load analysis for household energy demand
+- System sizing for off-grid and grid-tied solutions
+- Energy optimization for daily consumption
 
 ---
 
-###  EV Battery Charging System (CC-CV)
-Simulation of electric vehicle battery charging using Constant Current–Constant Voltage strategy.
-
- Repository:
-- ev_cc_cv_battery_charging_system
-
----
-
-### Lithium-Ion Battery Thermal Model
-Electro-thermal modeling of lithium-ion battery using Simscape Electrical.
-
- Repository:
-- lithium_ion_battery_thermal_model
+###  Commercial PV Systems
+- High-capacity PV system design
+- Peak load management
+- Energy efficiency optimization for commercial buildings
 
 ---
 
-## System Integration Concept
-
-These projects are not standalone — they form a complete energy ecosystem:
-
-- PV system generates power
-- DC-DC converter optimizes energy extraction
-- Battery system stores energy
-- EV system consumes energy
-- Off-grid system integrates all components
+###  Water Pumping Systems
+- Solar-powered water pumping design
+- Pump sizing and energy requirement calculations
+- Rural and agricultural applications
 
 ---
 
-##  Tools & Technologies
+##  Off-Grid PV System Design (Manual Sizing)
 
-- MATLAB
-- Simulink
-- Simscape Electrical
-- Power Electronics Modeling
-- Control Systems Design
+This project includes a complete **off-grid solar PV system design** for residential applications.
+
+The system sizing was performed using **manual engineering calculations**, including:
+- Load assessment
+- PV array sizing
+- Battery bank sizing
+- Inverter selection
+
+This project demonstrates real-world photovoltaic system engineering design methodology used in rural electrification applications.
+
+👉 [Off-Grid PV System Design (Manual Sizing)](https://github.com/marwa-abdelkareem/sizing_and_design_of_solar_pV_off_grid_system_manually)
 
 ---
 
-##  Engineering Objective
+## Tools & Technologies
 
-To design and simulate integrated renewable energy systems that bridge the gap between theoretical modeling and real-world electrification applications.
+- AutoCAD (Electrical & PV Layout Design)
+- Revit (BIM-based system modeling)
+- Manual Engineering Calculations
+- PV System Sizing Methods
+- Microsoft Excel (Load & Energy Analysis)
 
 ---
 
-##  Author
+##  Engineering Workflow
 
-**Marwa Abdelkareem**  
-Electrical Engineer | Power Electronics & Renewable Energy Systems  
-MATLAB / Simulink Specialist
+1. Load analysis and energy demand estimation  
+2. PV system sizing (modules, inverter, battery)  
+3. System configuration (off-grid / grid-tied / hybrid)  
+4. CAD design and layout development  
+5. Performance evaluation and validation  
+
+---
+
+## Applications
+
+- Residential solar electrification
+- Commercial building energy systems
+- Agricultural water pumping systems
+- Rural electrification projects
+- Sustainable energy planning
+
+---
+
+## Author
+
+Marwa Abdelkareem  
+Electrical / Renewable Energy Systems Engineer  
+PV Design • Power Systems • CAD/BIM Integration
